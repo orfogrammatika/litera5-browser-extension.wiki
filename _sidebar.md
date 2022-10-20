@@ -1,0 +1,4 @@
+[Установка](install)
+* [Chrome](install-chrome)
+
+[Работа](operate)
