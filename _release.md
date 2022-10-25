@@ -15,7 +15,7 @@
 ### Ссылки
 
 - [Инструкция по установке](https://github.com/orfogrammatika/litera5-browser-extension/wiki/install)
-- [Инструкция по работе](https://github.com/orfogrammatika/litera5-browser-plugin/wiki/operate)
+- [Инструкция по работе](https://github.com/orfogrammatika/litera5-browser-extension/wiki/operate)
 - [Как работает расширение](https://www.youtube.com/watch?v=XcDkLqT_XlI)
 
 
