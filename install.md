@@ -11,8 +11,8 @@
 
 Установите плагин по инструкции
 
-- [для Хромоподобных браузеров](https://gitlab.com/litera5/litera5-browser-plugin/-/wikis/install-chrome)
-- [для Mozilla Firefox](https://gitlab.com/litera5/litera5-browser-plugin/-/wikis/install-firefox)
+- [для Хромоподобных браузеров](install-chrome)
+- [для Mozilla Firefox](install-firefox)
 
 #### Настройка через кабинет Литера5
 
